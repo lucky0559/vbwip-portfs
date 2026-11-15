@@ -215,10 +215,6 @@ section[id] {
   line-height: 0.9;
 }
 
-.thesis-header__title {
-  color: var(--oxide-text);
-}
-
 .section-title--medium {
   max-width: 12ch;
   font-size: clamp(2.65rem, 5vw, 5rem);
@@ -1196,6 +1192,8 @@ section[id] {
 }
 
 .thesis-header__title {
+  padding-bottom: 0.22em;
+  color: var(--oxide);
   font-family: var(--display);
   font-size: clamp(4rem, 10vw, 9rem);
   letter-spacing: -0.075em;
