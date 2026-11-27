@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "appRoot": "/Users/luckyangelo/Dev/vbwip",
+  "repoRoot": "/Users/luckyangelo/Dev/vbwip",
+  "contextRoot": "/Users/luckyangelo/Dev/vbwip",
+  "sessionRoot": "/Users/luckyangelo/Dev/vbwip/.impeccable/live",
+  "productPath": "/Users/luckyangelo/Dev/vbwip/PRODUCT.md",
+  "designPath": "/Users/luckyangelo/Dev/vbwip/DESIGN.md",
+  "resolvedFrom": "cwd"
+}
